@@ -23,12 +23,12 @@
     }
   },
   "expected_effect": "Skor rendah dan hampir sama di kedua segmen, karena rankingnya tidak memakai riwayat pelanggan dan 12 produk hanya sebagian kecil dari 120.000 kandidat.",
-  "observed_effect": "",
-  "train_seconds": 0.6,
+  "observed_effect": "MAP@12 0.0027 pada semua kasus, 0.0024 untuk satu order sebelumnya dan 0.0027 untuk lebih dari satu.",
+  "train_seconds": 0.5,
   "hardware": "CPU 4 core, RAM 16 GB (cloud)",
   "seed": 42,
   "n_train": 21912993,
   "sampling": "Seluruh baris transaksi training, tanpa sampel",
   "pretrained": "",
-  "commit": "a14902a"
+  "commit": "805884b"
 }
