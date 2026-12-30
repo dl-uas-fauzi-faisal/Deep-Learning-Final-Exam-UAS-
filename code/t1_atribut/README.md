@@ -28,3 +28,17 @@ DATA_ROOT=/path/data ARTIFACT_ROOT=/path/artifacts \
 | Metrik utama | Rata-rata macro-F1 kategori, warna, dan motif |
 
 Versi data: DL1 versi 2 (4,84 GB). DL1 dan DL2 harus sama-sama versi 2.
+
+## Hasil
+
+Diukur pada 15.000 gambar validasi, Colab Tesla T4, seed 42. Sumber angka: `code/results/t1_*.json`.
+
+| Model | Macro-F1 rata-rata | Kategori | Warna | Motif | Tiga atribut benar | Waktu training |
+|---|---|---|---|---|---|---|
+| Baseline CLIP + linear | 0,7628 | 0,6333 | 0,8979 | 0,7571 | 45,2% | 10 detik (+757 detik embedding) |
+| ConvNeXt-Tiny | 0,9870 | 0,9961 | 0,9690 | 0,9959 | 96,1% | 39,6 menit |
+| ConvNeXt-Tiny, loss berbobot kelas | 0,9871 | 0,9960 | 0,9694 | 0,9958 | 96,1% | 39,1 menit |
+
+Model final adalah run berbobot kelas (SHA-256 berawalan `f5c2b4d89def`) sesuai aturan skor validasi tertinggi. Selisihnya dengan model tanpa bobot tidak bermakna: +0,0001, interval bootstrap 95% -0,0005 sampai +0,0006.
+
+`color_check.py` membuat `figures/color_overlap.png`. `figures/metric_limitation.jpg` disusun ulang dari keluaran notebook karena judul aslinya bertumpuk.

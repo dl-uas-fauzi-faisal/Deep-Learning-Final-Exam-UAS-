@@ -1,0 +1,25 @@
+{
+  "task": "t1",
+  "run": "main",
+  "metric_primary": "macro_f1_mean",
+  "scores": {
+    "macro_f1_category": 0.99609118983321,
+    "acc_category": 0.9959333333333333,
+    "macro_f1_color": 0.968964498935849,
+    "acc_color": 0.9686,
+    "macro_f1_pattern": 0.9959074046229761,
+    "acc_pattern": 0.996,
+    "macro_f1_mean": 0.986987697797345,
+    "exact_match": 0.9608666666666666,
+    "best_epoch": 4
+  },
+  "expected_effect": "Fine-tune penuh menaikkan ketiga atribut, terbesar pada motif, karena backbone dapat belajar mengabaikan latar dan lipatan.",
+  "observed_effect": "Selisih terhadap baseline: category +0.3628, color +0.0711, pattern +0.2388. Kenaikan terbesar pada kategori, bukan motif seperti dugaan.",
+  "train_seconds": 2377,
+  "hardware": "Tesla T4, 2 vCPU",
+  "seed": 42,
+  "n_train": 120000,
+  "sampling": "tanpa sampling, seluruh train.csv",
+  "pretrained": "timm/convnext_tiny.fb_in22k_ft_in1k, semua layer dilatih",
+  "commit": "31430cd"
+}
