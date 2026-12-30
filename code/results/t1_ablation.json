@@ -1,0 +1,25 @@
+{
+  "task": "t1",
+  "run": "ablation",
+  "metric_primary": "macro_f1_mean",
+  "scores": {
+    "macro_f1_category": 0.9959731281840366,
+    "acc_category": 0.9958666666666667,
+    "macro_f1_color": 0.9694492015004004,
+    "acc_color": 0.969,
+    "macro_f1_pattern": 0.9958449570175993,
+    "acc_pattern": 0.996,
+    "macro_f1_mean": 0.9870890955673454,
+    "exact_match": 0.9610666666666666,
+    "best_epoch": 4
+  },
+  "expected_effect": "Pembobotan kelas menaikkan recall kelas langka dan menurunkan presisinya. Karena ketidakseimbangan hanya sekitar 4-5 kali, perubahan macro-F1 diduga kecil (di bawah 0,01), sedangkan akurasi sedikit turun.",
+  "observed_effect": "Selisih terhadap model utama: category -0.0001, color +0.0005, pattern -0.0001. Macro-F1 rata-rata +0,0001, interval bootstrap 95% memuat nol. Akurasi tidak turun seperti dugaan.",
+  "train_seconds": 2348,
+  "hardware": "Tesla T4, 2 vCPU",
+  "seed": 42,
+  "n_train": 120000,
+  "sampling": "tanpa sampling, seluruh train.csv",
+  "pretrained": "timm/convnext_tiny.fb_in22k_ft_in1k, semua layer dilatih",
+  "commit": "31430cd"
+}
