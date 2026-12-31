@@ -36,7 +36,7 @@
   "n_train": 115000,
   "sampling": "115,000 gambar train (5 arsip disisihkan untuk dev); 150,000 kueri train acak dengan minimal 10 produk relevan",
   "pretrained": "timm/convnext_tiny.fb_in22k_ft_in1k@bc48a87 (backbone dibekukan, kepala dilatih) dan indobenchmark/indobert-base-p1@c2cd0b5 (semua lapisan dilatih)",
-  "commit": "",
+  "commit": "2f882da",
   "config": {
     "seed": 42,
     "text_model": "indobenchmark/indobert-base-p1",

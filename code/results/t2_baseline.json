@@ -24,7 +24,7 @@
   "n_train": 0,
   "sampling": "",
   "pretrained": "sentence-transformers/clip-ViT-B-32@327ab67 (gambar, dibekukan) dan sentence-transformers/clip-ViT-B-32-multilingual-v1@58edf8c (teks, dibekukan)",
-  "commit": "",
+  "commit": "2f882da",
   "config": {
     "seed": 42,
     "text_model": "indobenchmark/indobert-base-p1",
