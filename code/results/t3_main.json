@@ -1,0 +1,54 @@
+{
+  "task": "t3",
+  "run": "main",
+  "metric_primary": "map@12",
+  "scores": {
+    "all": {
+      "map@12": 0.10776906798641173,
+      "recall@12": 0.2328333333333333,
+      "hit_rate@12": 0.3339,
+      "n": 40000
+    },
+    "one_prior_order": {
+      "map@12": 0.10185589566839566,
+      "recall@12": 0.2108783783783784,
+      "hit_rate@12": 0.29621621621621624,
+      "n": 3700
+    },
+    "more_than_one": {
+      "map@12": 0.10837178802984587,
+      "recall@12": 0.2350711662075298,
+      "hit_rate@12": 0.33774104683195594,
+      "n": 36300
+    }
+  },
+  "expected_effect": "MAP@12 di atas aturan beli lagi (0,0923), karena model memakai pola beli ulang dan pola barang A ke B sekaligus.",
+  "observed_effect": "MAP@12 0.1078; satu order 0.1019, lebih dari satu 0.1084. Pembanding: beli lagi 0.0923, pola A ke B 0.1386.",
+  "train_seconds": 683.1,
+  "hardware": "Tesla T4",
+  "seed": 42,
+  "n_train": 1931922,
+  "sampling": "Semua contoh dari cutoff semu 1 Agustus, 1 September, dan 1 Oktober 2025",
+  "pretrained": "",
+  "commit": "",
+  "best_epoch": 3,
+  "config": {
+    "dim": 128,
+    "layers": 2,
+    "heads": 4,
+    "drop": 0.2,
+    "max_orders": 20,
+    "epochs": 10,
+    "patience": 2,
+    "batch": 1024,
+    "n_neg": 16384,
+    "lr": 0.002,
+    "lr_decay": 0.7,
+    "warmup": 1000,
+    "wd": 0.01,
+    "clip": 5.0,
+    "seed": 42,
+    "n_train": null,
+    "n_val": null
+  }
+}
