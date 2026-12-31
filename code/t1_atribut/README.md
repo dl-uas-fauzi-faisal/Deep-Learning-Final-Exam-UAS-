@@ -35,7 +35,7 @@ Diukur pada 15.000 gambar validasi, Colab Tesla T4, seed 42. Sumber angka: `code
 
 | Model | Macro-F1 rata-rata | Kategori | Warna | Motif | Tiga atribut benar | Waktu training |
 |---|---|---|---|---|---|---|
-| Baseline CLIP + linear | 0,7628 | 0,6333 | 0,8979 | 0,7571 | 45,2% | 10 detik (+757 detik embedding) |
+| Baseline CLIP + linear | 0,7628 | 0,6333 | 0,8979 | 0,7571 | 45,1% | 10 detik (+757 detik embedding) |
 | ConvNeXt-Tiny | 0,9870 | 0,9961 | 0,9690 | 0,9959 | 96,1% | 39,6 menit |
 | ConvNeXt-Tiny, loss berbobot kelas | 0,9871 | 0,9960 | 0,9694 | 0,9958 | 96,1% | 39,1 menit |
 
