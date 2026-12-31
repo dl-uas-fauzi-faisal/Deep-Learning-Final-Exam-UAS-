@@ -31,6 +31,12 @@ Diukur pada 25.000 kueri dan 15.000 produk validasi, Colab Tesla T4, seed 42. Su
 
 Model final adalah ConvNeXt dilatih + IndoBERT, dibekukan di tag `t2-freeze`.
 
+## Prediksi test
+
+`pencarian.csv` di tingkat teratas repo berisi 10 produk untuk masing-masing dari 25.000 kueri test. Berkas ini dibuat setelah tag `t2-freeze`, dengan bobot yang dimuat dari Drive tanpa training ulang.
+
+Keluaran run itu disimpan di `t2_pencarian_test.ipynb`. Kodenya sama dengan `t2_pencarian.ipynb`, hanya `PREDIKSI_TEST` yang diubah menjadi `True`. Log training tetap ada di `t2_pencarian.ipynb`.
+
 ## Bobot model
 
 Bobot disimpan di Google Drive, tidak di repo. Taruh berkasnya di `MyDrive/UAS_DL/hasil/t2/` dengan nama yang sama.
