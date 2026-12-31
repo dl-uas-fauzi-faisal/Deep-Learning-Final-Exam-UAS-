@@ -30,7 +30,7 @@
   "n_train": 1931922,
   "sampling": "Semua contoh dari cutoff semu 1 Agustus, 1 September, dan 1 Oktober 2025",
   "pretrained": "",
-  "commit": "",
+  "commit": "ff6f3f2",
   "best_epoch": 3,
   "config": {
     "dim": 128,
