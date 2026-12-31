@@ -1,0 +1,64 @@
+{
+  "cfg": {
+    "seed": 42,
+    "backbone": "convnext_tiny.fb_in22k_ft_in1k",
+    "backbone_rev": "bc48a87f119bae1b06418f5340bfa97ef75d4609",
+    "img_size": 256,
+    "img_batch": 64,
+    "img_epochs": 3,
+    "lr_backbone": 0.0001,
+    "lr_head": 0.001,
+    "wd": 0.05,
+    "warmup": 0.05,
+    "drop_path": 0.1,
+    "crop_min": 0.85,
+    "dev_shards": 5,
+    "frozen": false
+  },
+  "run": "main",
+  "hardware": "Tesla T4",
+  "epochs": [
+    {
+      "epoch": 1,
+      "loss": 1.0007354804296005,
+      "menit": 13.2,
+      "ndcg@10": 0.9873630206115005,
+      "recall@10": 0.8995028247560057,
+      "mrr@10": 0.9937763968253968,
+      "dev jenis": 0.992,
+      "dev warna": 0.961,
+      "dev motif": 0.993,
+      "dev lengan": 1.0,
+      "dev saku tempel": 0.9976
+    },
+    {
+      "epoch": 2,
+      "loss": 0.15678174670926712,
+      "menit": 12.2,
+      "ndcg@10": 0.9905271874880293,
+      "recall@10": 0.9019180494489758,
+      "mrr@10": 0.9950296984126984,
+      "dev jenis": 0.9942,
+      "dev warna": 0.9688,
+      "dev motif": 0.9952,
+      "dev lengan": 1.0,
+      "dev saku tempel": 0.999
+    },
+    {
+      "epoch": 3,
+      "loss": 0.08871452314550998,
+      "menit": 12.4,
+      "ndcg@10": 0.991788918730813,
+      "recall@10": 0.9028493549044517,
+      "mrr@10": 0.9954405873015874,
+      "dev jenis": 0.9966,
+      "dev warna": 0.9738,
+      "dev motif": 0.9968,
+      "dev lengan": 1.0,
+      "dev saku tempel": 0.9994
+    }
+  ],
+  "best": 0.991788918730813,
+  "best_epoch": 3,
+  "seconds": 2270.914179801941
+}

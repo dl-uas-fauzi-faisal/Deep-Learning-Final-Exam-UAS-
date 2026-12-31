@@ -1,0 +1,62 @@
+{
+  "cfg": {
+    "seed": 42,
+    "text_model": "indobenchmark/indobert-base-p1",
+    "text_rev": "c2cd0b51ddce6580eb35263b39b0a1e5fb0a39e2",
+    "text_len": 64,
+    "text_batch": 128,
+    "text_lr": 3e-05,
+    "text_epochs": 2,
+    "text_mask": 0.3,
+    "n_text": 150000,
+    "n_text_dev": 5000,
+    "min_rel": 10
+  },
+  "epochs": [
+    {
+      "epoch": 0.5,
+      "loss": 3.5662343082264956,
+      "tepat_dev": 1.0,
+      "tepat_val": 0.97704,
+      "tepat_val_kata_baru": 0.9728823168139085
+    },
+    {
+      "epoch": 1.0,
+      "loss": 1.802853523971688,
+      "tepat_dev": 1.0,
+      "tepat_val": 0.97952,
+      "tepat_val_kata_baru": 0.9783625454717249
+    },
+    {
+      "epoch": 1.0,
+      "loss": 1.801333537374573,
+      "tepat_dev": 1.0,
+      "tepat_val": 0.9798,
+      "tepat_val_kata_baru": 0.9786932489252138
+    },
+    {
+      "epoch": 1.5,
+      "loss": 0.02219546554435013,
+      "tepat_dev": 1.0,
+      "tepat_val": 0.98132,
+      "tepat_val_kata_baru": 0.9810081730996362
+    },
+    {
+      "epoch": 2.0,
+      "loss": 0.019623410803639992,
+      "tepat_dev": 1.0,
+      "tepat_val": 0.98108,
+      "tepat_val_kata_baru": 0.9796381159351821
+    },
+    {
+      "epoch": 2.0,
+      "loss": 0.01961817362693311,
+      "tepat_dev": 1.0,
+      "tepat_val": 0.98108,
+      "tepat_val_kata_baru": 0.9796381159351821
+    }
+  ],
+  "best": 0.98132,
+  "seconds": 647.0665063858032,
+  "hardware": "Tesla T4"
+}
