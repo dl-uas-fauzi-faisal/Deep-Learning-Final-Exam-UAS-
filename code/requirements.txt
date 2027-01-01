@@ -1,0 +1,25 @@
+# Dependensi ketiga tugas. Dijalankan dengan Python 3.13.
+# Versi yang dikunci adalah versi yang tercatat di keluaran notebook.
+# torch di Colab memakai build CUDA 13.0 (2.14.1+cu130).
+
+# Model
+torch==2.14.1
+timm==1.0.32
+transformers==5.24.1
+sentence-transformers        # baseline CLIP Tugas 2
+
+# Data
+polars==2.2.0
+pyarrow
+numpy
+pandas
+pillow
+scikit-learn                 # macro-F1 Tugas 1
+gdown                        # hanya dipakai kalau DL1_Mahasiswa.zip belum ada
+
+# Grafik dan menjalankan notebook
+matplotlib
+ipython
+ipykernel
+nbconvert
+pytest                       # uji metrik dan pembentukan data Tugas 3
